@@ -10,4 +10,42 @@
 |바드|그루트|
 |:---:|:---:|
 | <img src = "https://i.imgur.com/k9hX1UH.png" width="250" height="250">| <img src = "https://i.imgur.com/Cxc3e7j.jpg" width="250" height="250"> |
-|[바드](https://github.com/bar-d)|[그루트](https://github.com/Groot-94)|
+|[바드](https://github.com/bar-d)|[그루트](https://github.com/Groot-94)|  
+## 폴더 구조
+```
+  ├── OpenMarket
+  │   ├── Model
+  │   │   ├── Error
+  │   │   │   ├── CodableError.swift
+  │   │   │   ├── DataError.swift
+  │   │   │   └── NetworkError.swift
+  │   │   ├── JSONModel
+  │   │   │   ├── Currency.swift
+  │   │   │   ├── ProductDetail.swift
+  │   │   │   ├── ProductImage.swift
+  │   │   │   ├── ProductsDetailList.swift
+  │   │   │   ├── ProductsList.swift
+  │   │   │   ├── RegisterationProduct.swift
+  │   │   │   └── SecretProducts.swift
+  │   │   └── Network
+  │   │       ├── APIRequest.swift
+  │   │       ├── MyURLSession.swift
+  │   │       └── SessionProtocol.swift
+  │   ├── View
+  │   │    ├── LaunchScreen.storyboard
+  │   │    └── Main.storyboard              
+  │   ├── Controller
+  │   │    └── ViewController   
+  │   ├── Resources
+  │   │    ├── AppDelegate.swift
+  │   │    ├── Assets.xcassets
+  │   │    ├── Info.plist
+  │   │    └── SceneDelegate.swift
+  │   ├── TestDouble
+  │   │   └── MockSession.swift
+  │   │
+  │   └── OpenMarketTests
+  │       ├── ParsingTests.swift
+  │       └── RequestTests.swift
+  └── README.md
+```
