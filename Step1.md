@@ -16,6 +16,7 @@
 #### Mock Response를 테스트 하면서 URLSessionDataTask을 상속받아 init을 사용하는 부분에 경고창이 나옴.
 - deprecated 될 예정인 메서드는 99% 이상 예외없이 사용하시면 안됩니다.
 ### STEP 1 Concepts
+[PRLink](https://github.com/yagom-academy/ios-open-market/pull/177)
 - JSON Decoder
 - URLSession
 - MockSession
