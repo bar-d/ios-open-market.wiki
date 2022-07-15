@@ -11,6 +11,10 @@
 |:---:|:---:|
 | <img src = "https://i.imgur.com/k9hX1UH.png" width="250" height="250">| <img src = "https://i.imgur.com/Cxc3e7j.jpg" width="250" height="250"> |
 |[바드](https://github.com/bar-d)|[그루트](https://github.com/Groot-94)|  
+## UML  
+### [ClassDiagram]
+![](https://i.imgur.com/tUyiMcO.png)  
+
 ## 폴더 구조
 ```
   ├── OpenMarket
