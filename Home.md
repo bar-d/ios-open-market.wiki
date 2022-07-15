@@ -51,4 +51,5 @@
 ```
 
 [Ground Rules](https://github.com/bar-d/ios-open-market/wiki/Ground-Rules)  
-[Step1](https://github.com/bar-d/ios-open-market/wiki/Step1)
+[Step1](https://github.com/bar-d/ios-open-market/wiki/Step1)  
+[TroubleShooting](https://github.com/bar-d/ios-open-market/wiki/TroubleShooting)
