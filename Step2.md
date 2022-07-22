@@ -36,7 +36,7 @@
 - UISegmentedControl
 - UICollectionView
 - modern collection view
-- UIIndicatorView
+- UIActivityIndicatorView
 - asynchronous data fetching
 
 
