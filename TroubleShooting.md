@@ -1,6 +1,6 @@
 # TroubleShooting
-## Step1
-### Network에서 data를 받아오는 Unit Test를 하면서 테스트가 제대로 되지 않는 문제
+## 📌 Step1
+### 📍 Network에서 data를 받아오는 Unit Test를 하면서 테스트가 제대로 되지 않는 문제
 - 네트워크는 서버에서 언제 응답이 올지 모르기 때문에 dataTask의 completionHandler는 비동기 실행.
 - `XCTAssertEqual`이 실행되는 시점보다 completionHandler의 비동기 실행이 느려서 테스트가 실패하는 문제가 있었음.
 - 해결하기 위해서 Asynchronous Tests and Expectations 공식문서를 참고했다.
@@ -35,9 +35,9 @@ func test_APIRequest를_받아와서_디코딩이_잘되는지() {
 ```
 [Asynchronous Tests and Expectations](https://developer.apple.com/documentation/xctest/asynchronous_tests_and_expectations)
 
-## Stpe2
+## 📌 Stpe2
 
-### UICollectionView layout 초기화
+### 📍 UICollectionView layout 초기화
  - 처음 UICollectionView 인스턴스를 생성해 주었더니 다음과 같은 오류가 남
 ```
   UICollectionView must be initialized with a non-nil layout parameter
@@ -46,21 +46,21 @@ func test_APIRequest를_받아와서_디코딩이_잘되는지() {
 - layout을 초기화시켜 주어 해결
 
 
-### lazy var
+### 📍 lazy var
 - `listConfiguration`을 인스턴스로 만들고, `listLayout` 내부의 프로퍼티로 사용하려고 하니 다음과 같은 오류 발생
 ```
     Cannot use instance member 'listConfiguration' within property initializer; property initializers run before 'self' is available
 ```
 - 인스턴스가 생성되기전 내부 프로퍼티의 파라미터로 사용하려고 하여 다음과 같은 오류 발생
 - lazy var를 사용하여 초기화 시점을 동일하게 만들어서 해결
-### hashable 채택
+### 📍 hashable 채택
 - 데이터를 불러왔더니 같은 값을 가지고 있다고 앱 크래쉬 발생
 - 데이터를 불러오는 구조체인 `ProductDetail`에 `Hashable`을 채택해 해결
 - Hashable이란?
     - 정수 Hash 값을 제공하는 타입
     - 그 값 자체로 유일하게 표현이 가능한 방법을 제공  
 
-### Ambigious UILabel height in autoresizing UITableViewCell 경고창이 뜨는 문제
+### 📍 Ambigious UILabel height in autoresizing UITableViewCell 경고창이 뜨는 문제
 - StackView에 Label을 순서대로 넣은 상태에서 label들의 text만 정해주면 따로 label들의 constraints 설정없이 레이아웃이 정렬된다고 생각했습니다.
 - 하지만, 그림과 같은 경고창을 보여줬습니다.
 
@@ -75,13 +75,13 @@ func test_APIRequest를_받아와서_디코딩이_잘되는지() {
 
 [UIStackView.Distribution.equalCentering - 공식문서](https://developer.apple.com/documentation/uikit/uistackview/distribution/equalcentering)
 
-### UIView with rounded corners and drop shadow / Modern Collection View's grid layout 사용 시 cell에 테두리가 자동으로 설정된다고 생각했으나, 테두리가 나타나지 않음.
+### 📍 UIView with rounded corners and drop shadow / Modern Collection View's grid layout 사용 시 cell에 테두리가 자동으로 설정된다고 생각했으나, 테두리가 나타나지 않음.
 - grid view를 구현하면서 cell의 테두리가 나타나지 않아서 Modern Collection View's grid에 대해 찾아봤지만 테두리에 대한 내용을 찾지 못함.
 - cell의 draw 함수를 override 해서 layout 프로퍼티를 이용해 테두리를 구현.
 
 [참고 사이트](https://stackoverflow.com/questions/4754392/uiview-with-rounded-corners-and-drop-shadow)
 
-### snapshot.deleteAllItems() 을 사용해서 cell의 item을 새로고침 하면서 main thread 관련 경고가 나타남.
+### 📍 snapshot.deleteAllItems() 을 사용해서 cell의 item을 새로고침 하면서 main thread 관련 경고가 나타남.
 
 <img src = "https://i.imgur.com/uCyLS26.png" width="700" height="200">
 
