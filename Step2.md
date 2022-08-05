@@ -21,15 +21,11 @@
 >[참고 사이트](https://stackoverflow.com/questions/4754392/uiview-with-rounded-corners-and-drop-shadow)
 
 ## STEP 2 Answers
-### 1️⃣ 
-  size가 ambiguous 하다고 말하면, 반대로 explicit 하게 지정해주면 해결됩니다. 가장 쉬운 방법은 constraint를 주는 것이지요. height/ y position / top / bottom 이 모호하다고 하면 height 에 constraint를 걸어주면 되고, width / x / leading / trailing 이 모호하다고 하면 width에 constraint를 걸어주면 대부분 잡힙니다.
-
-### 2️⃣
-�테두리 (border) 와 관련해서. Modern CollectionView에서 관련 설정을 해본 경험이 없어서 정확한 답변은 어렵습니다.
-다만 draw를 이용한 해결은 가급적 피해야하는 방향입니다. 왜냐면 굉장히 강력한 무기 이기 때문에, 잘못 쓰면 성능 등의 사이드이펙트가 발생하기 쉽기 때문입니다.
+draw를 이용한 해결은 가급적 피해야하는 방향입니다. 왜냐면 굉장히 강력한 무기 이기 때문에, 잘못 쓰면 성능 등의 사이드이펙트가 발생하기 쉽기 때문입니다.
 우선 Border를 그리겠다고 마음 먹은 상태에서 답변을 드릴게요.
-(1) view를 이용해서 line을 만들어 주는 방법이 있습니다. 단순무식하지만 꽤 효율적일 때가 많습니다.
-(2) layer.borderWidth를 이용하는 방법이 있습니다. 꽤 명확한 지정 방식이지요.
+
+- (1) view를 이용해서 line을 만들어 주는 방법이 있습니다. 단순무식하지만 꽤 효율적일 때가 많습니다.
+- (2) layer.borderWidth를 이용하는 방법이 있습니다. 꽤 명확한 지정 방식이지요.
 어지간 하면 1, 2,번에서 마무리가 되실거고요. 여기서 부족한 경우라면 최종의 최종 방법으로 draw를 이용해주세요 .
 
 ## STEP 2 Concepts
