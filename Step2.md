@@ -20,7 +20,7 @@
 > `Modern Collection View의 메서드나 프로퍼티를 이용해서 그려주는 방법이 있는지 궁금합니다.`  
 >[참고 사이트](https://stackoverflow.com/questions/4754392/uiview-with-rounded-corners-and-drop-shadow)
 
-### STEP 2 Answers
+## STEP 2 Answers
 ### 1️⃣ 
   size가 ambiguous 하다고 말하면, 반대로 explicit 하게 지정해주면 해결됩니다. 가장 쉬운 방법은 constraint를 주는 것이지요. height/ y position / top / bottom 이 모호하다고 하면 height 에 constraint를 걸어주면 되고, width / x / leading / trailing 이 모호하다고 하면 width에 constraint를 걸어주면 대부분 잡힙니다.
 
@@ -32,7 +32,7 @@
 (2) layer.borderWidth를 이용하는 방법이 있습니다. 꽤 명확한 지정 방식이지요.
 어지간 하면 1, 2,번에서 마무리가 되실거고요. 여기서 부족한 경우라면 최종의 최종 방법으로 draw를 이용해주세요 .
 
-#### STEP 2 Concepts
+## STEP 2 Concepts
 - UISegmentedControl
 - UICollectionView
 - modern collection view
@@ -40,5 +40,5 @@
 - asynchronous data fetching
 
 
-### STEP 2 Reviews And Update
+## STEP 2 Reviews And Update
 [PR Link](https://github.com/yagom-academy/ios-open-market/pull/184)
