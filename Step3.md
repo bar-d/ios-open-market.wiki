@@ -1,9 +1,5 @@
 # 3️⃣ STEP 3
 ## STEP 3 Questions
-### 1️⃣ 
-### 2️⃣ 
-
-## STEP 3 Answers
 ### 1️⃣ ViewController의 역할을 View가 가지고 있음
 - View는 ViewController로 부터 데이터를 받아와서 말 그대로 뷰만 보여주고 있어야 하는데 현재 뷰에서 데이터까지 가져오는 역할을 하고 있음
 - 기능 분리를 아직 해결 못함
@@ -19,6 +15,9 @@
 - 정상적으로 동작은 했지만, 레이아웃 관련 문제가 발생해서 아직 해결하지 못했습니다.
     ![](https://i.imgur.com/r84wIoR.png)
 - 이 부분은 UIToolbar, AccessoryView를 더 공부해보고 해결해보도록 하겠습니다. 
+
+## STEP 3 Answers
+
 ### STEP 3 Concepts
 - multipart/form-data
 - URLRequest
