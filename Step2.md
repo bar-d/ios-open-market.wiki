@@ -21,6 +21,7 @@
 >[참고 사이트](https://stackoverflow.com/questions/4754392/uiview-with-rounded-corners-and-drop-shadow)
 
 ## STEP 2 Answers
+### UIView with rounded corners and drop shadow / Modern Collection View's grid layout 사용 시 cell에 테두리가 자동으로 설정된다고 생각했으나, 테두리가 나타나지 않음.
 draw를 이용한 해결은 가급적 피해야하는 방향입니다. 왜냐면 굉장히 강력한 무기 이기 때문에, 잘못 쓰면 성능 등의 사이드이펙트가 발생하기 쉽기 때문입니다.
 우선 Border를 그리겠다고 마음 먹은 상태에서 답변을 드릴게요.
 
