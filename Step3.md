@@ -17,8 +17,12 @@
 - 이 부분은 UIToolbar, AccessoryView를 더 공부해보고 해결해보도록 하겠습니다. 
 
 ## STEP 3 Answers
+### UITextView의 Keyboard를 구성하는 부분에서 해결하지 못 한 문제들
+우선 키보드 올리고 내리는 등의 처리, 키보드 악세서리 쪽 처리는 이번 과제의 핵심이 아니기 때문에요.
+한번 경험하신 것으로 족합니다. 동작에 큰 문제가 없는 한 이쪽은 더이상 신경쓰지 말아주세요 .
 
-### STEP 3 Concepts
+키보드가 화면을 가리는 문제는 대부분 https://github.com/hackiftekhar/IQKeyboardManager 로 해결하거든요. 한번 참고해보세요 .
+## STEP 3 Concepts
 - multipart/form-data
 - URLRequest
     - POST
